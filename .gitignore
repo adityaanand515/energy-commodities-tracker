@@ -1,0 +1,4 @@
+~$*.xlsx
+*.tmp
+.DS_Store
+Energy_Volatility_Dashboard.xlsx.xlsx
