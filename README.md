@@ -13,7 +13,7 @@ A reproducible MySQL and Microsoft Excel project for exploring energy benchmark 
 | Henry Hub Natural Gas | `DHHNGSP` | USD/MMBtu |
 | US Gulf Coast Gasoline | `DGASUSGULF` | USD/gallon |
 
-The source CSVs contain observations beginning in 2010. The SQL views and exports used by the dashboard are filtered to `trade_year >= 2021`.
+The source CSVs contain observations beginning in 2010. The dashboard CSV exports are filtered to `trade_year >= 2021`.
 
 ## What the project does
 
